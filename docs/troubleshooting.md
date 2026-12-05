@@ -234,7 +234,7 @@ When GitHub CLI is installed, also verify the repository-bound provenance:
 
 ```bash
 gh attestation verify Awakened-PoE-Trade-Native-*.AppImage \
-  --repo JuanchiBruzzone/awakened-poe-trade-native
+  --repo z3fir/awakened-poe-trade-native
 ```
 
 Ensure the file is executable:

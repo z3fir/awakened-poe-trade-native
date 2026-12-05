@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://github.com/SnosMe/awakened-poe-trade"><img alt="Upstream: SnosMe/awakened-poe-trade" src="https://img.shields.io/badge/upstream-SnosMe%2Fawakened--poe--trade-6f42c1?logo=github"></a>
-  <a href="https://github.com/JuanchiBruzzone/awakened-poe-trade-native/actions/workflows/native-linux.yml"><img alt="Native CI" src="https://github.com/JuanchiBruzzone/awakened-poe-trade-native/actions/workflows/native-linux.yml/badge.svg"></a>
-  <a href="https://github.com/JuanchiBruzzone/awakened-poe-trade-native/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/JuanchiBruzzone/awakened-poe-trade-native?display_name=tag"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/JuanchiBruzzone/awakened-poe-trade-native"></a>
+  <a href="https://github.com/z3fir/awakened-poe-trade-native/actions/workflows/native-linux.yml"><img alt="Native CI" src="https://github.com/z3fir/awakened-poe-trade-native/actions/workflows/native-linux.yml/badge.svg"></a>
+  <a href="https://github.com/z3fir/awakened-poe-trade-native/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/z3fir/awakened-poe-trade-native?display_name=tag"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/z3fir/awakened-poe-trade-native"></a>
   <img alt="Wayland only" src="https://img.shields.io/badge/platform-Plasma%20Wayland-1d99f3?logo=kde">
 </p>
 
@@ -32,7 +32,7 @@ application created by upstream.
 > project by myself. AI assistance is used so the project can continue to
 > receive fixes, upstream integrations, documentation, and new features. The
 > software is provided as-is. Please open a
-> [GitHub issue](https://github.com/JuanchiBruzzone/awakened-poe-trade-native/issues)
+> [GitHub issue](https://github.com/z3fir/awakened-poe-trade-native/issues)
 > for reproducible bugs or feature requests, and open a pull request when you
 > have a tested fix or improvement. AI-assisted changes are reviewed and
 > tested where practical, but users and contributors must verify behavior in
@@ -80,7 +80,7 @@ required host tools. Path of Exile is also expected to use native Wayland.
 
 ## Download
 
-Download the latest AppImage from the [GitHub Releases page](https://github.com/JuanchiBruzzone/awakened-poe-trade-native/releases).
+Download the latest AppImage from the [GitHub Releases page](https://github.com/z3fir/awakened-poe-trade-native/releases).
 
 ```bash
 chmod +x Awakened-PoE-Trade-Native-*.AppImage
@@ -98,7 +98,7 @@ Read [Linux dependencies and setup](docs/linux-dependencies.md) before
 installing. For logs, recovery steps, and common fixes, use the
 [self-service troubleshooting guide](docs/troubleshooting.md). The same guides
 are available on the
-[native documentation site](https://juanchibruzzone.github.io/awakened-poe-trade-native/).
+[native documentation site](https://z3fir.github.io/awakened-poe-trade-native/).
 
 The AppImage bundles and loads its KWin bridge automatically. Source-build
 users install the same bridge once with:
@@ -188,12 +188,12 @@ Verify a downloaded release with:
 ```bash
 sha256sum -c Awakened-PoE-Trade-Native-*.AppImage.sha256
 gh attestation verify Awakened-PoE-Trade-Native-*.AppImage \
-  --repo JuanchiBruzzone/awakened-poe-trade-native
+  --repo z3fir/awakened-poe-trade-native
 ```
 
 ## Issues, fixes, and feature requests
 
-Use the [issue tracker](https://github.com/JuanchiBruzzone/awakened-poe-trade-native/issues)
+Use the [issue tracker](https://github.com/z3fir/awakened-poe-trade-native/issues)
 for native Linux problems and requests. Before reporting a problem:
 
 1. Confirm Plasma, the application, and Path of Exile are using native

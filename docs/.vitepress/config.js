@@ -21,13 +21,13 @@ export default defineConfig({
   themeConfig: {
     appVersion: '3.29.102-native.1',
     github: {
-      releasesUrl: 'https://github.com/JuanchiBruzzone/awakened-poe-trade-native/releases'
+      releasesUrl: 'https://github.com/z3fir/awakened-poe-trade-native/releases'
     },
     socialLinks: [
       {
         text: 'Native GitHub',
         color: '#1d99f3',
-        link: 'https://github.com/JuanchiBruzzone/awakened-poe-trade-native'
+        link: 'https://github.com/z3fir/awakened-poe-trade-native'
       },
       {
         text: 'Upstream',
@@ -72,7 +72,7 @@ export default defineConfig({
           link: '/upstream-sync'
         }, {
           text: 'Contributing',
-          link: 'https://github.com/JuanchiBruzzone/awakened-poe-trade-native/blob/master/CONTRIBUTING.md'
+          link: 'https://github.com/z3fir/awakened-poe-trade-native/blob/master/CONTRIBUTING.md'
         }]
       }
     ]

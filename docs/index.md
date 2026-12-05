@@ -41,8 +41,8 @@ maintains the native Plasma Wayland integration and continuously reviews new
 upstream work for compatibility.
 
 - [Visit and support upstream](https://github.com/SnosMe/awakened-poe-trade)
-- [Native source and issue tracker](https://github.com/JuanchiBruzzone/awakened-poe-trade-native)
-- [Latest native release](https://github.com/JuanchiBruzzone/awakened-poe-trade-native/releases/latest)
+- [Native source and issue tracker](https://github.com/z3fir/awakened-poe-trade-native)
+- [Latest native release](https://github.com/z3fir/awakened-poe-trade-native/releases/latest)
 
 ## Maintenance notice
 

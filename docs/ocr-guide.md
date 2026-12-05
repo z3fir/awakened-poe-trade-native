@@ -13,7 +13,7 @@ The repository installer downloads the pinned upstream archive, verifies its
 SHA-256 checksum, and installs only the required templates and language data:
 
 ```bash
-git clone --depth 1 https://github.com/JuanchiBruzzone/awakened-poe-trade-native.git
+git clone --depth 1 https://github.com/z3fir/awakened-poe-trade-native.git
 cd awakened-poe-trade-native
 ./install-ocr-data.sh
 ```
