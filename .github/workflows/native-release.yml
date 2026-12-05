@@ -87,6 +87,9 @@ jobs:
       - name: Package AppImage
         env:
           APP_VERSION: ${{ steps.version.outputs.version }}
+          # Arch rolling currently ships glibc 2.44. Bump this when the
+          # supported baseline moves; package-appimage.sh defaults to 2.43.
+          GLIBC_BASELINE: '2.44'
           SKIP_BUILD: 1
           APPIMAGE_EXTRACT_AND_RUN: 1
           LINUXDEPLOY: ${{ github.workspace }}/linuxdeploy-x86_64.AppImage

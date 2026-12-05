@@ -127,10 +127,10 @@ for library in libgfortran.so.5 libgfortran.so.5.0.0 libquadmath.so.0 libquadmat
     "$APP_DIR/usr/lib/$library"
 done
 
-# The current Qt/KDE bundle targets glibc 2.43. Reject a single accidentally
-# newer dependency before producing another AppImage that passes CI but cannot
-# start on the supported rolling-release baseline. Local builds on a newer
-# rolling-release system may raise the baseline explicitly.
+# The current Qt/KDE bundle defaults to a glibc 2.43 baseline. Reject a single
+# accidentally newer dependency before producing another AppImage that passes CI
+# but cannot start on the supported rolling-release baseline. Local builds on a
+# newer rolling-release system may raise the baseline explicitly.
 GLIBC_BASELINE="${GLIBC_BASELINE:-2.43}"
 while IFS= read -r -d '' binary; do
   if ! readelf -h "$binary" >/dev/null 2>&1; then
