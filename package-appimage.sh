@@ -129,7 +129,9 @@ done
 
 # The current Qt/KDE bundle targets glibc 2.43. Reject a single accidentally
 # newer dependency before producing another AppImage that passes CI but cannot
-# start on the supported rolling-release baseline.
+# start on the supported rolling-release baseline. Local builds on a newer
+# rolling-release system may raise the baseline explicitly.
+GLIBC_BASELINE="${GLIBC_BASELINE:-2.43}"
 while IFS= read -r -d '' binary; do
   if ! readelf -h "$binary" >/dev/null 2>&1; then
     continue
@@ -141,9 +143,9 @@ while IFS= read -r -d '' binary; do
       | tail -1
   )"
   if [[ -n "$required" ]] &&
-     [[ "$(printf '%s\n' 2.43 "$required" | sort -V | tail -1)" != "2.43" ]]; then
-    printf 'error: %s requires glibc %s (maximum supported is 2.43)\n' \
-      "$binary" "$required" >&2
+     [[ "$(printf '%s\n' "$GLIBC_BASELINE" "$required" | sort -V | tail -1)" != "$GLIBC_BASELINE" ]]; then
+    printf 'error: %s requires glibc %s (maximum supported is %s)\n' \
+      "$binary" "$required" "$GLIBC_BASELINE" >&2
     exit 1
   fi
 done < <(find "$APP_DIR/usr" -type f -print0)

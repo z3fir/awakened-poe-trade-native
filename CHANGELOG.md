@@ -24,6 +24,8 @@ Native integration of Awakened PoE Trade 3.30.103 (Covens league).
   overlay browser activation, and the price-check window layout fix.
 - Native documentation stays on VitePress; upstream's Astro documentation
   migration was not adopted in this integration.
+- The AppImage glibc baseline can be overridden with `GLIBC_BASELINE` for local
+  builds on rolling-release systems newer than the 2.43 release baseline.
 
 ## 3.29.102-native.2
 
